@@ -1,0 +1,18 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "agentflight"
+version = "0.1.0"
+description = "Record an AI agent run, replay it offline, and turn a bad run into a test."
+readme = "README.md"
+license = { text = "MIT" }
+authors = [{ name = "Ramon Cortez" }]
+requires-python = ">=3.11"
+
+[project.scripts]
+agentflight = "agentflight.cli:main"
+
+[tool.setuptools]
+packages = ["agentflight"]
